@@ -1,0 +1,181 @@
+v26.13.0
+
+> discovered-practical-exercise@1.0.0 test
+> node --test
+
+✔ the November 30 synthetic demo agrees with the planned reports (4.808958ms)
+✔ report rows sort by highest age, then name, with unknown ages last (2.23975ms)
+✔ review dates default to today and an explicit date controls the eight-day cutoff (2.548458ms)
+✔ invalid status dates go to review with unknown age and preserve immediate follow-up (1.319083ms)
+✔ matching uses both identity fields and the job, while rejection takes precedence (1.223916ms)
+✔ email validation checks format and keeps malformed addresses separate (1.423542ms)
+✔ same-stage rows use the latest date and ambiguous ownership goes to review (1.290875ms)
+✔ reordered and extra columns, quoted fields, BOM, and short records are visible (1.483459ms)
+✔ empty CSVs produce review notes and structurally invalid CSVs return a clear error (1.742459ms)
+✔ the worker processes more than 10,000 distinct applications (69.477458ms)
+✔ the standalone worker writes the same copy-ready text by default and with --format txt (192.819417ms)
+✔ the standalone worker rejects invalid review dates before creating reports (165.390625ms)
+✔ the standalone worker reports a nonexistent CSV path (83.799208ms)
+✔ HTML exports write timestamped tables and escape CSV values (170.147375ms)
+▶ local upload works without a password and surfaces failed uploads
+  ✔ the HTML option returns table versions of the same reports (110.787791ms)
+  ✔ rejects invalid review dates and returns validation errors (87.92075ms)
+  ✔ rejects an upload with a wrong file extension (0.868ms)
+  ✔ rejects a missing upload (0.67875ms)
+  ✔ rejects an upload over 25 MB (22.543542ms)
+✔ local upload works without a password and surfaces failed uploads (651.843083ms)
+✔ the configured password protects the page and upload routes with a one-hour cookie (108.421542ms)
+✔ the server rejects an expired session even if the cookie is still sent (8.198542ms)
+ℹ tests 22
+ℹ suites 0
+ℹ pass 22
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 905.150334
+
+v22.24.0
+TAP version 13
+# Subtest: the November 30 synthetic demo agrees with the planned reports
+ok 1 - the November 30 synthetic demo agrees with the planned reports
+  ---
+  duration_ms: 7.448958
+  type: 'test'
+  ...
+# Subtest: report rows sort by highest age, then name, with unknown ages last
+ok 2 - report rows sort by highest age, then name, with unknown ages last
+  ---
+  duration_ms: 2.030958
+  type: 'test'
+  ...
+# Subtest: review dates default to today and an explicit date controls the eight-day cutoff
+ok 3 - review dates default to today and an explicit date controls the eight-day cutoff
+  ---
+  duration_ms: 2.333458
+  type: 'test'
+  ...
+# Subtest: invalid status dates go to review with unknown age and preserve immediate follow-up
+ok 4 - invalid status dates go to review with unknown age and preserve immediate follow-up
+  ---
+  duration_ms: 1.53625
+  type: 'test'
+  ...
+# Subtest: matching uses both identity fields and the job, while rejection takes precedence
+ok 5 - matching uses both identity fields and the job, while rejection takes precedence
+  ---
+  duration_ms: 1.540417
+  type: 'test'
+  ...
+# Subtest: email validation checks format and keeps malformed addresses separate
+ok 6 - email validation checks format and keeps malformed addresses separate
+  ---
+  duration_ms: 2.093833
+  type: 'test'
+  ...
+# Subtest: same-stage rows use the latest date and ambiguous ownership goes to review
+ok 7 - same-stage rows use the latest date and ambiguous ownership goes to review
+  ---
+  duration_ms: 1.328375
+  type: 'test'
+  ...
+# Subtest: reordered and extra columns, quoted fields, BOM, and short records are visible
+ok 8 - reordered and extra columns, quoted fields, BOM, and short records are visible
+  ---
+  duration_ms: 1.201458
+  type: 'test'
+  ...
+# Subtest: empty CSVs produce review notes and structurally invalid CSVs return a clear error
+ok 9 - empty CSVs produce review notes and structurally invalid CSVs return a clear error
+  ---
+  duration_ms: 2.667042
+  type: 'test'
+  ...
+# Subtest: the worker processes more than 10,000 distinct applications
+ok 10 - the worker processes more than 10,000 distinct applications
+  ---
+  duration_ms: 78.612791
+  type: 'test'
+  ...
+# Subtest: the standalone worker writes the same copy-ready text by default and with --format txt
+ok 11 - the standalone worker writes the same copy-ready text by default and with --format txt
+  ---
+  duration_ms: 93.066
+  type: 'test'
+  ...
+# Subtest: the standalone worker rejects invalid review dates before creating reports
+ok 12 - the standalone worker rejects invalid review dates before creating reports
+  ---
+  duration_ms: 75.179459
+  type: 'test'
+  ...
+# Subtest: the standalone worker reports a nonexistent CSV path
+ok 13 - the standalone worker reports a nonexistent CSV path
+  ---
+  duration_ms: 36.247958
+  type: 'test'
+  ...
+# Subtest: HTML exports write timestamped tables and escape CSV values
+ok 14 - HTML exports write timestamped tables and escape CSV values
+  ---
+  duration_ms: 80.548125
+  type: 'test'
+  ...
+# Subtest: local upload works without a password and surfaces failed uploads
+    # Subtest: the HTML option returns table versions of the same reports
+    ok 1 - the HTML option returns table versions of the same reports
+      ---
+      duration_ms: 48.392041
+      type: 'test'
+      ...
+    # Subtest: rejects invalid review dates and returns validation errors
+    ok 2 - rejects invalid review dates and returns validation errors
+      ---
+      duration_ms: 46.772875
+      type: 'test'
+      ...
+    # Subtest: rejects an upload with a wrong file extension
+    ok 3 - rejects an upload with a wrong file extension
+      ---
+      duration_ms: 1.685834
+      type: 'test'
+      ...
+    # Subtest: rejects a missing upload
+    ok 4 - rejects a missing upload
+      ---
+      duration_ms: 1.2155
+      type: 'test'
+      ...
+    # Subtest: rejects an upload over 25 MB
+    ok 5 - rejects an upload over 25 MB
+      ---
+      duration_ms: 33.868083
+      type: 'test'
+      ...
+    1..5
+ok 15 - local upload works without a password and surfaces failed uploads
+  ---
+  duration_ms: 381.442542
+  type: 'test'
+  ...
+# Subtest: the configured password protects the page and upload routes with a one-hour cookie
+ok 16 - the configured password protects the page and upload routes with a one-hour cookie
+  ---
+  duration_ms: 70.60025
+  type: 'test'
+  ...
+# Subtest: the server rejects an expired session even if the cookie is still sent
+ok 17 - the server rejects an expired session even if the cookie is still sent
+  ---
+  duration_ms: 11.50775
+  type: 'test'
+  ...
+1..17
+# tests 22
+# suites 0
+# pass 22
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 564.869292

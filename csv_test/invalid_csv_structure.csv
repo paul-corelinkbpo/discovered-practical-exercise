@@ -1,0 +1,3 @@
+Candidate Name,Email,Job Title,Hiring Manager,Status,Status Date,Status
+Missing Fields,invalid@example.com,Plumber
+Extra Fields,extra@example.com,Plumber,Jordan Alvarez,New candidate,2026-11-01,,Unexpected

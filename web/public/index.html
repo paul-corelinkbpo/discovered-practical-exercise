@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Applicant follow-up</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+
+<body>
+  <main>
+    <header>
+      <h1>Applicant follow-up</h1>
+      <p>Upload a Discovered CSV to prepare weekly drafts and a review list.</p>
+    </header>
+
+    <form id="upload_form" aria-label="CSV upload">
+      <div>
+        <label for="csv">Applicant CSV</label>
+        <input id="csv" name="csv" type="file" accept=".csv,text/csv" required>
+      </div>
+
+      <div>
+        <label for="review_date">Review date <span>optional</span></label>
+        <input id="review_date" name="review_date" type="date" aria-describedby="review_date_help">
+        <small id="review_date_help">Leave blank to use today.</small>
+      </div>
+
+      <div>
+        <label for="format">Report format</label>
+        <select id="format" name="format">
+          <option value="txt">Plain text</option>
+          <option value="html">HTML tables</option>
+        </select>
+      </div>
+
+      <button class="primary" type="submit">Generate reports</button>
+    </form>
+    <p id="run_status" role="status" aria-live="polite"></p>
+
+    <section id="results" aria-labelledby="results_title" hidden>
+      <h2 id="results_title">Report</h2>
+      <p id="report_summary"></p>
+
+      <h3>Hiring manager drafts</h3>
+      <div id="drafts"></div>
+
+      <h3>Office manager review</h3>
+      <div id="office_review"></div>
+    </section>
+  </main>
+</body>
+</html>
