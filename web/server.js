@@ -25,6 +25,7 @@ const upload = multer({
 let current_job;
 
 app.disable("x-powered-by");
+if (process.env.TRUST_PROXY === "1") app.set("trust proxy", 1);
 enable_password_lock(app, process.env.APP_PASSWORD);
 app.use(express.static(fileURLToPath(new URL("./public/", import.meta.url))));
 
@@ -97,6 +98,7 @@ app.use((error, _request, response, _next) => {
   response.status(500).json({ error: "The upload could not be processed. Try again." });
 });
 
-const server = app.listen(Number(process.env.PORT ?? 3000), "127.0.0.1", () => {
+const host = process.env.HOST ?? "127.0.0.1";
+const server = app.listen(Number(process.env.PORT ?? 3000), host, () => {
   console.log(`Open http://127.0.0.1:${server.address().port} to test a CSV.`);
 });
