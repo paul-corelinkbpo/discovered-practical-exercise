@@ -34,6 +34,8 @@ cp -n .env.example .env
 
 Restart the upload page after editing `.env`.
 
+When deploying the upload page in Coolify, run `npm start`, expose container port `3000`, and set the runtime environment variable `HOST=0.0.0.0`. Route the app through HTTPS and set `APP_PASSWORD` to require sign-in. Set `TRUST_PROXY=1` when Traefik is the only proxy hop to the container so Express can mark the session cookie as Secure. Leave the container port unmapped on the host.
+
 ## Run the worker from the terminal
 
 The Node.js worker is the app you deploy. It reads one CSV, saves the reports, and exits. Run this from the project folder after `npm ci`.
